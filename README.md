@@ -14,7 +14,7 @@
 
 ### 👋 About Me
 
-- 🎓 2nd-year **B.Tech, AI & Data Science** — Dhanalakshmi Srinivasan University, Trichy/Perambalur, Tamil Nadu
+- 🎓 3rd-year **B.Tech, AI & Data Science** — Dhanalakshmi Srinivasan University, Trichy/Perambalur, Tamil Nadu
 - 🔭 Currently pivoting from **Data Analyst** track to **Full-Stack AI Engineer**
 - 🌍 Long-term goal: self-funded **Masters in Germany**, backed by freelance income + a strong portfolio
 - 💼 Running a web dev + AI freelance operation on the side — client sites, dashboards, and local AI tools
